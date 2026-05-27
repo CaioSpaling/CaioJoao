@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        #resultado {
+            margin-top: 15px;
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px dashed #ccc;
+            min-height: 40px;
+            /* Definindo um tamanho inicial padrão para o controle do JavaScript */
+            font-size: 16px;
+        }
+
+        .controles button {
+            margin-right: 5px;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Editor</h2>
+
+    <form id="meuFormulario">
+        <label for="texto">Texto:</label><br>
+        <textarea id="texto" rows="6"
+            cols="60">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed facilisis ut nisl a varius. Quisque sodales et magna sed finibus. Mauris pretium quam ut neque pulvinar mattis ac at purus. Curabitur mollis lacinia odio nec dapibus.</textarea>
+        <br><br>
+        <button type="button" id="btnSalvar">Salvar Texto</button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <div class="controles">
+        <button id="btnAumentar">+</button>
+        <button id="btnDiminuir">-</button>
+        <button id="btnNegrito">B</button>
+        <button id="btnItalico">I</button>
+    </div>
+
+    <script src="scripts1.js"></script>
+
+</body>
+
+</html>

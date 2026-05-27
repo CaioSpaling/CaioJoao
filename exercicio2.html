@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de estoque</title>
+</head>
+<body>
+    <h1>Controle de estoque</h1>
+
+    <label for="nomeproduto">Produto:</label>
+    <input type="text" name="nomeProduto" id="nomeProduto">
+
+    <label for="estoque">Estoque:</label>
+    <input type="text" name="estoque" id="qtdEstoque">
+
+    <button type="button" id="btnSalvar">Salvar</button>
+
+    <table id="tabelaEstoque">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Produto</th>
+                <th>Quantidade</th>
+            </tr>   
+        </thead>
+        <tbody id="corpoTabela">
+
+        </tbody>
+    </table>
+
+    <h1>Adicionar/Remover Estoque</h1>
+
+    <label for="idproduto">Id do produto:</label>
+    <input type="text" name="idproduto" id="idProduto">
+
+    <label for="qtdAdicionar">Quantidade:</label>
+    <input type="text" name="qtdadicionar" id="qtdAdicionar">
+
+    <button type="button" id="btnConfirmar">Confirmar</button>
+
+    </br>
+    </br>
+
+    <input type="radio" name="escolha" id="opcAdicionar">
+    <label for="escolha">Adicionar</label>
+    
+    <input type="radio" name="escolha" id="opcRemover">
+    <label for="escolha">Remover</label>
+
+    <script src="scripts2.js" type="text/javascript"></script>
+</body>
+</html>
+
+
+<style>
+
+table {
+    margin-top: 20px;
+    border-collapse: collapse;
+    width: 40%;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+thead {
+    background-color: #f2f2f2;
+}
+</style>
